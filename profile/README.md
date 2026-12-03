@@ -14,7 +14,6 @@
 <p align="center">
   <a href="https://qeploy.com">qeploy.com</a> ·
   <a href="https://youtu.be/ps9nNNANyLU">본선 시연 영상</a> ·
-  <a href="./docs/finals-presentation.pdf">발표 자료 (PDF)</a> ·
   <a href="https://www.npmjs.com/package/@qeploy/cli">@qeploy/cli</a>
 </p>
 
